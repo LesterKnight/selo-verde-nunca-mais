@@ -32,6 +32,7 @@ Arquivos desta skill (ler quando indicado):
 - `references/onboarding.md`: entrevista, reescrita do currículo e modelos dos arquivos de dados.
 - `references/diretrizes.md`: modos de trabalho, comandos, limites e regras de resposta.
 - `references/pequeno-gafanhoto.md`: preparo para entrevistas (debrief, banco de perguntas, gaps, treino).
+- `references/linkedin-perfil.md`: ajuste do perfil do LinkedIn (diagnóstico, textos, aprovação, aplicação).
 - `references/portais.md`: base dos portais já operados, com campos e cuidados.
 
 ## Porta de entrada: nada começa sem isto
@@ -43,6 +44,10 @@ Verificar nesta ordem. Faltou algo, resolver antes de buscar qualquer vaga.
 3. **Extensão do Chrome.** Toda navegação é feita no Chrome do usuário, pelas ferramentas `mcp__claude-in-chrome__*` (carregar por ToolSearch em uma chamada só; começar por `tabs_context_mcp`). Se não houver ferramenta ou não conectar, parar e orientar: instalar a extensão "Claude in Chrome" na Chrome Web Store, entrar com a conta, deixar o Chrome aberto. Não usar outro navegador nem scripts de automação.
 4. **Conector do Gmail.** Conferir se existem as ferramentas `search_threads`, `get_thread` e de envio (`send_message`, `reply`). Serve para ler alertas de vagas, conferir confirmações de candidatura e, quando necessário, enviar e-mail. Se faltar, avisar que dá para seguir sem ele, mas sem conferir confirmações, e orientar a conectar o Gmail nos conectores do Claude.
 5. **Logins.** Conferir no Chrome se o usuário está logado no LinkedIn. Login em qualquer plataforma é dele (ver limites).
+
+## Perfil do LinkedIn (`references/linkedin-perfil.md`)
+
+Com a porta de entrada concluída e antes da primeira rodada, oferecer **uma vez** o ajuste do perfil do LinkedIn. Se o usuário aceitar, ler o roteiro e seguir. Se recusar, gravar a recusa em `perfil.md` e não perguntar de novo. Oferecer de novo só se o currículo for refeito ou se ele pedir.
 
 ## Ciclo de uma rodada
 

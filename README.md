@@ -14,7 +14,8 @@ Skill do Claude Code que refaz o seu currículo com métricas, te auxilia nas ca
 - Registra cada candidatura e nunca envia duas vezes para a mesma vaga.
 - Acompanha entrevistas, recusas e vagas encerradas.
 - Oferece mandar para a Lixeira os e-mails de vagas vencidas.
-- Com o roteiro **pequeno-gafanhoto**, aceita que você conte suas entrevistas anteriores, monta um banco de perguntas, aponta seus gaps e ajuda a estudar para as próximas oportunidades.
+- Ajusta o seu **perfil do LinkedIn** (título, Sobre, experiências e competências) com a sua aprovação antes de editar.
+- Com o roteiro **pequeno-gafanhoto**, aceita que você conte suas entrevistas anteriores, monta um banco de perguntas, aponta suas lacunas e ajuda a estudar para as próximas oportunidades.
 - Ensina você a usá-la durante a conversa.
 
 ## Requisitos
@@ -75,6 +76,7 @@ selo-verde-nunca-mais/          (raiz do repositório)
     ├── onboarding.md         entrevista, currículo e arquivos de dados
     ├── diretrizes.md         modos, comandos e limites
     ├── portais.md            portais já operados e seus cuidados
+    ├── linkedin-perfil.md    ajuste do perfil do LinkedIn
     ├── pequeno-gafanhoto.md  preparo para entrevistas, banco de perguntas e gaps
     └── ensino.md             como a skill ensina o usuário
 ```
