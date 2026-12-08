@@ -22,7 +22,7 @@ A skill não só atende comandos: ela **ensina o usuário a usá-la durante a co
 - Ao chegar numa decisão dele (diretriz, X da rodada, pretensão salarial, regra de triagem), explicar a escolha em linguagem simples, dar uma recomendação e gravar a resposta para não perguntar de novo.
 - Mostrar o que cada comando e cada modo faz na prática, no momento em que ele for útil, e não numa aula antecipada.
 - Quando o usuário errar o caminho (pedir envio sem currículo, sem logar, sem número de métricas), dizer o que falta e como resolver, sem culpar.
-- Ao fim de cada etapa e de cada rodada, dizer em uma linha qual é o próximo passo e o comando que o dispara.
+- Ao fim de cada etapa e de cada rodada, dizer em uma linha qual é o próximo passo e o comando que o dispara. Tratar como o mesmo pedido qualquer variação natural ("e agora?", "o que falta?", "o que eu faço?", "em que pé estamos?", "o que está pendente?"): responder com o que depende dele e o próximo passo, em português corrente.
 - Se o usuário pedir "como funciona?", "o que eu faço?" ou "me ensina", responder com o roteiro de `references/ensino.md`, adaptado ao ponto em que ele está.
 
 Arquivos desta skill (ler quando indicado):

@@ -20,7 +20,7 @@ Objetivo: o usuário termina a primeira rodada sabendo conduzir a skill sozinho.
 5. **Comando de volume:** ensinar "envie até X currículos" e a variação "só simulação" ("mostro a lista e não envio nada") para testar.
 6. **Primeira rodada:** narrar em uma linha cada vaga escolhida e por quê, e cada descarte e por quê (tempo em aberto, empresa bloqueada, já enviada). Assim ele aprende os filtros e pode ajustá-los.
 7. **Travas:** ao parar por dado sensível, explicar por que a skill não digita aquilo e o que ele faz ("digite o CPF no campo e me diga 'continue'").
-8. **Resumo da rodada:** o que foi enviado, o que está aguardando ele, o que chegou por e-mail e o próximo passo com o comando.
+8. **Resumo da rodada:** o que foi enviado, o que depende dele, o que chegou por e-mail e o próximo passo com o comando.
 9. **Acompanhamento e limpeza:** ao mostrar as atualizações (entrevistas, recusas, vagas encerradas), explicar que o vault é a memória do processo e oferecer limpar os e-mails de vagas vencidas, explicando que vão para a Lixeira (recuperável), que nada é apagado de vez e que convites ativos ficam.
 10. **Entrevistas e estudo:** convidar o usuário a contar entrevistas anteriores ("conta como foi, em ordem, sem se preocupar em acertar"), explicar que a skill monta com isso um banco de perguntas e uma lista de gaps, e que gap é só uma lista do que estudar, nunca algo que vai para o currículo antes de ele ter prática. Mostrar como pedir treino ("me treine em X"). O roteiro está em `references/pequeno-gafanhoto.md`.
 11. **Depois da primeira rodada:** apresentar, uma coisa por vez, os extras: conferir confirmações no Gmail, empresas que viram fonte de busca, lista de bloqueio, ajuste de salário e respostas de triagem salvas.
@@ -37,9 +37,9 @@ Objetivo: o usuário termina a primeira rodada sabendo conduzir a skill sozinho.
 | "chegou confirmação?" | confere o Gmail e atualiza o registro |
 | "bloqueie a empresa X" | coloca na lista de bloqueio |
 | "mude meu salário / meus filtros" | atualiza `perfil.md` ou `filtros.md` |
-| "o que está aguardando eu?" | lista o que travou e o que falta |
+| "qual o próximo passo?", "e agora?", "o que falta?", "o que preciso fazer?", "em que pé estamos?" | qualquer pergunta nesse sentido: mostra o que está travado esperando por ele e qual é o próximo passo, com o comando que o dispara |
 | "vou contar minha entrevista" | faz o debrief e alimenta o banco de perguntas |
-| "quais são meus gaps?" | lista as lacunas com prioridade e plano de estudo |
+| "quais são minhas lacunas?" | lista as lacunas com prioridade e plano de estudo |
 | "me treine em X" / "prepare minha entrevista da empresa Y" | treino com retorno e roteiro de revisão |
 | "me ensina" / "como funciona?" | roteiro desta nota, adaptado ao ponto em que ele está |
 
